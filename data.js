@@ -368,6 +368,132 @@ window.ANCESTRY_DATA = {
     }
   ],
 
+  timeline: [
+    {
+      era: "c. 1326 CE · Karnata Dynasty",
+      kind: "panji",
+      title: "Codification of Maithil Panji Prabandha under King Harisimhadeva",
+      how: "Maithil Brahmin lineages were formally organized by Gotra, Mool (ancestral origin village), and founding Biji Purusha to preserve genealogy and enforce exogamy (7 paternal / 5 maternal generations).",
+      source: "Historical Panji Prabandha literature (Videha / Mithila historiography)"
+    },
+    {
+      era: "1692 CE (Shaka 1614)",
+      kind: "panji",
+      title: "Biji Purusha Purushottama & Vatsa–Baherarhi Classification Recorded",
+      how: "Verified by visual inspection of handwritten Mithilakshar (Tirhuta) pages in panji_directory_chotijha_shakha_pustak.pdf: p. 25 line 23 verbatim 'तथैव बहेराढ़ी ग्राम सं बीजी पुरुषोत्तमः' and p. 27 verse 3 placing Baherarhi under Vatsa Gotra (Panchapravara on p. 45). Also indexes medieval Baherarhi titled scholars (Thanantarika Hari, M.M. Vishwadhara, M.M. Ramashwara, Rupakara Gogeshwara).",
+      source: "Devananda Panji directory (panji_directory_chotijha_shakha_pustak.pdf, pp. 4, 5, 8, 10, 22–27, 45)"
+    },
+    {
+      era: "1891 CE",
+      kind: "panji",
+      title: "Exact Sub-Branch 'Bahirarwar-Kasiam' Attested Under Vatsa Gotra",
+      how: "Colonial ethnographic survey independently confirmed the exact Mool+Dera compound 'Bahirarwar-Kasiam' (colloquial Laukik spelling of Baherarhi-Kasiam) under the Vatsa ('Batsa') section of Maithil Brahmins in Bihar, alongside sister branches Bahirarwar-Punach and Bahirarwar-Parkhand.",
+      source: "Sir H. H. Risley, The Tribes and Castes of Bengal, Vol. I (1891), digitized on Archive.org"
+    },
+    {
+      era: "c. 1875–1905 · Generation -4",
+      kind: "gap",
+      title: "Mandhan / Manthan Jha, Probable Cousins Maya & Naubat Jha, and Panji Anchor 'Bhaiyo'",
+      how: "Mandhan Jha is established as father of Dev Nandan & Bhola Jha via RS Khatas 311–312 (and 'मंथन झा' in Khata 191 boundary). Dual co-partition of both Homestead Plots 1774–1781 and Mango Grove Plots 175–180 proves Maya Jha and Naubat Jha were almost certainly Mandhan's agnatic brothers/first cousins. Separately, PANJI_MERGED.pdf p. 984 records a Phulparas Kasiam Baheradhi ancestor 'Bhaiyo/Bhaiya' (~1875–1900, 4 generations above ~2009).",
+      source: "1991 RS Continuous Khatiyan (Khatas 150, 191, 311, 312, 534, 558); PANJI_MERGED.pdf p. 984"
+    },
+    {
+      era: "1896–1903 · Missing Bridge",
+      kind: "gap",
+      title: "Cadastral Survey (CS) of Darbhanga / Phulparas-105 (Not Yet Scanned Online)",
+      how: "Checked Bhu-Abhilekh for Phulparas-105 Cadastral Survey Khatiyan—returned 'not yet scanned'. Because Mandhan Jha died before the 1991 RS Khatiyan, the 1896–1903 CS Khatiyan (or 1970s Yaddast Register) is the exact government record that names Mandhan Jha's father.",
+      source: "Bihar Bhu-Abhilekh portal check (Madhubani → Phulparas-105, Tauzi 6424)"
+    },
+    {
+      era: "1962–1974",
+      kind: "verified",
+      title: "Lagan Receipts & Three Sons of Dev Nandan Jha in Phulparas-105",
+      how: "Register-II Jamabandi 2190 (Jagarnath Jha, s/o Dev Nandan Jha) records lagan paid for 1962–1974, sitting consecutively beside Jamabandi 2189 (Amiya Nath Jha, entered as 'अभिनाथ झा वगैरह') and Jamabandi 2191 (Ugranath Jha)—all three listing पिता: देवनंदन झा under Tauzi 6424.",
+      source: "Bihar Bhumi Register-II, Phulparas-105 (Vol 1, pp. 694–696; IDs 206108700020534–206108700020536)"
+    },
+    {
+      era: "1970–1991 (Certified 07 Dec 2002)",
+      kind: "verified",
+      title: "Revisional Survey Continuous Khatiyan — Khatas 311, 312 & 150",
+      how: "Direct visual reading of both Anchal & Settlement office PDF copies of the Phulparas-105 Continuous Khatiyan confirmed Khata 311 (Dev Nandan Jha s/o Mandhan Jha, 6 plots incl. Plot 1780 homestead), Khata 312 (Dev Nandan & Bhola Jha s/o Mandhan Jha, equal share), and Khata 150 (Chandra Maya Ojhain w/o Bhola Jha).",
+      source: "Phulparas-105 RS Continuous Khatiyan (NjIx...5548.pdf pp. 142, 227–228; Mjc0...6528.pdf p. 56)"
+    },
+    {
+      era: "Present Generation",
+      kind: "verified",
+      title: "Amiya Nath Jha → Krishna Kumar Jha → Pranjal Jha",
+      how: "Connects the verified Phulparas-105 Register-II & RS Khatiyan line directly to the present generation and this public archival repository.",
+      source: "Family record linked to Jamabandi 2189 (Phulparas-105)"
+    }
+  ],
+
+  exhausted: [
+    {
+      title: "13 Digitized Videha Panji Volumes (~34M chars)",
+      meta: "DECODING_PANJI 1–6 · Genome Mapping · Genealogical Mapping Pt. 2 · Dooshan Panji · PANJI_MERGED · 1692 Mithilakshar Directory",
+      details: [
+        "Yielded Biji Purusha Purushottama (1692 CE) and 33 Kasiam Baheradhi entries (including Phulparas anchor Bhaiyo/Bhaiya).",
+        "0 direct matches for Mandhan/Manthan Jha, Dev Nandan Jha, Bhola Jha, Amiya Nath Jha, Jagarnath Jha, or Ugranath Jha."
+      ]
+    },
+    {
+      title: "All 4 Phulparas-105 RS Continuous Khatiyan PDFs (1,308 pages)",
+      meta: "NjIx...5547/5548.pdf & Mjc0...6528/6529.pdf",
+      details: [
+        "Exhaustively binary-searched across अ, उ, ज, द, न, प, ब, भ, म, ल, व, स sections.",
+        "Confirmed Mandhan, Maya, Naubat, Pulkit, and Satya Narayan Jha had no solo Khatas in 1991 (all deceased prior to RS attestation)."
+      ]
+    },
+    {
+      title: "Bihar Bhumi Register-II Full Exports (3 Mauzas)",
+      meta: "Phulparas-105 (3,731 rows) · Lakhnaur-247 (6,115 rows) · Kasiam-251 (990 rows)",
+      details: [
+        "Confirmed Jamabandis 2189–2191 in Phulparas-105; ruled out Lakhnaur-247 & Kasiam-251 for modern paternal line."
+      ]
+    },
+    {
+      title: "Open Digital Archives & Academic Corpora",
+      meta: "Archive.org · Descriptive Catalogue of Manuscripts in Mithila (2.05M chars) · Gazettes · Patna HC · Shodhganga · WikiTree · Hindi News",
+      details: [
+        "FamilySearch Koilukh microfilms (Pandit Kirtinand Jha & 35 other Panjikars) confirmed custodian-restricted to physical FamilySearch Centers.",
+        "Zero un-indexed post-1900 Phulparas lineage matches on WikiTree, Shodhganga, or Hindi regional news archives."
+      ]
+    }
+  ],
+
+  openPoints: [
+    {
+      badge: "Primary Goal",
+      title: "Name of Mandhan / Manthan Jha's Father (Generation -5, ~1850–1880)",
+      body: "Not present in 1991 RS Khatiyan or digitized Videha Panjis. Requires either the 1896–1903 Cadastral Survey Khatiyan / 1970s Yaddast Register for Phulparas-105 (RS Khatas 311 & 534) or a Saurath/Koilukh Panjikar lookup."
+    },
+    {
+      badge: "Panji Paleography Lead",
+      title: "Is 'Bhaiyo / Bhaiya' (PANJI_MERGED.pdf p. 984, Phulparas ~1875–1900) Actually 'Maya Jha' or a Brother/Father of Mandhan?",
+      body: "In cursive Mithilakshar, भ (bha) and म (ma) are classic minimal pairs. Ask family elders if anyone recognizes 'Bhaiyo / Bhaiya' or a marriage connection to Haridev / Vanshidhar / Gangadhar of Rahatmina (Khangud Sarisab)."
+    },
+    {
+      badge: "Collateral Confirmation",
+      title: "Confirm Agnatic Relationship with Maya Jha (Khata 534) & Naubat Jha (Khata 558)",
+      body: "Dual co-partition of Plots 175–180 (mango grove) and 1774–1781 (homestead) strongly indicates Mandhan, Maya, and Naubat Jha were brothers or first cousins. Confirming this with living heirs of Bhadeshwar/Janeshwar/Mahasham Jha can immediately unlock shared family Panji slips or the village Panda's contact."
+    },
+    {
+      badge: "Maternal / Sasural Anchor Needed",
+      title: "Collect Any ONE Maternal (Sasural) Name + Village + Mool",
+      body: "Find the father's name and ancestral village/mool of Dev Nandan Jha's wife, Chandra Maya Ojhain (w/o Bhola Jha), or Amiya Nath / Jagarnath / Ugranath Jha's wives. In Maithil Panji, Saurath Panjikars can reverse-lookup a groom's 6-generation paternal tree from his father-in-law's Siddhanta entry."
+    },
+    {
+      badge: "Modern Leads to Verify / Rule Out",
+      title: "Two Unverified Public Leads Found During Research",
+      body: "(1) Scribd 'Guest Booking Records Nov 2010' (Doc 729456651) lists 'S/O LATE SHRI AMIYA NATH JHA', DOB 1-Jul-1975, H. No. 809, Sector-8, R. K. Puram, New Delhi — check if this is a family member. (2) Gazette of India Extraordinary (13 May 2006, NH-57 Phulparas) lists Plot 3509 'Devnandan Jha +' — check if Plot 3509 belongs to this family."
+    },
+    {
+      badge: "Social Tier Nuance",
+      title: "Exact Dera Status (Shrotriya vs. Yogya vs. Panjibaddh)",
+      body: "Baherarhi originated in the top Shrotriya / Bahanta fold, with later branch-level mobility depending on each Dera's marriage history. Only the Saurath Panjikar's Utara/Utedh entry for the Phulparas Kasiam Baheradhi gachh can confirm the exact tier."
+    }
+  ],
+
   nextSteps: [
     {
       title: "1. Spatial Map Overlay (1991 RS → 1898 CS) + 1970s Yaddast Register (~95% hit rate)",

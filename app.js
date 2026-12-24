@@ -92,6 +92,42 @@
     panjiWrap.appendChild(div);
   });
 
+  // Render Timeline
+  const tlWrap = document.getElementById("timeline-list");
+  data.timeline.forEach((item) => {
+    const div = document.createElement("div");
+    div.className = `tl-item ${item.kind}`;
+    div.innerHTML = `
+      <div class="tl-era">${item.era}</div>
+      <div class="tl-title">${item.title}</div>
+      <p class="tl-how"><strong>How we know:</strong> ${item.how}</p>
+      <div class="tl-source"><strong>Source:</strong> ${item.source}</div>
+    `;
+    tlWrap.appendChild(div);
+  });
+
+  // Render Exhausted Archives
+  const exhWrap = document.getElementById("exhausted-list");
+  data.exhausted.forEach((item) => {
+    const div = document.createElement("div");
+    div.className = "info-card";
+    div.innerHTML = `
+      <h3>${item.title}</h3>
+      <div class="meta">${item.meta}</div>
+      ${item.details.map((d) => `<p>${d}</p>`).join("")}
+    `;
+    exhWrap.appendChild(div);
+  });
+
+  // Render Open Points
+  const openWrap = document.getElementById("open-points");
+  data.openPoints.forEach((o) => {
+    const div = document.createElement("div");
+    div.className = "step-item";
+    div.innerHTML = `<span class="open-badge">${o.badge}</span><h3>${o.title}</h3><p>${o.body}</p>`;
+    openWrap.appendChild(div);
+  });
+
   // Render Next Steps
   const stepsWrap = document.getElementById("next-steps");
   data.nextSteps.forEach((s) => {

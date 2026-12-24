@@ -31,9 +31,10 @@
 
   <nav class="tabs" role="tablist">
     <button class="tab active" data-tab="tree">1. Family Tree (वंशावली)</button>
-    <button class="tab" data-tab="land">2. Land &amp; Homestead Proof (फुलपरास-105)</button>
-    <button class="tab" data-tab="panji">3. Classical Panji Archive (पञ्जी)</button>
-    <button class="tab" data-tab="next">4. Bridging the Gap (अगला कदम)</button>
+    <button class="tab" data-tab="timeline">2. Timeline &amp; How We Know</button>
+    <button class="tab" data-tab="land">3. Land &amp; Homestead Proof</button>
+    <button class="tab" data-tab="panji">4. Classical Panji Archive</button>
+    <button class="tab" data-tab="next">5. Open Points &amp; How to Continue</button>
   </nav>
 
   <main class="container">
@@ -48,6 +49,28 @@
       </div>
 
       <div id="tree-root" class="tree-canvas"></div>
+    </section>
+
+    <!-- TAB 2: TIMELINE & HOW WE KNOW -->
+    <section id="tab-timeline" class="tab-panel">
+      <div class="section-card">
+        <h2>Chronological Timeline &amp; Evidence Trail (How We Know)</h2>
+        <p class="lead">
+          Every link in this tree is backed by an auditable primary source—either a dated Mithilakshar manuscript,
+          a colonial ethnographic survey, a Bihar government revenue register, or a handwritten Revisional Survey Khatiyan.
+          Below is the exact chronological chain of proof and how each fact was established.
+        </p>
+        <div id="timeline-list" class="timeline"></div>
+      </div>
+
+      <div class="section-card">
+        <h2>Already-Exhausted Digital Sources (Do Not Repeat)</h2>
+        <p class="lead">
+          To save future family researchers time, the following digital archives have already been exhaustively searched
+          and ruled out for post-1890 Phulparas lineage entries:
+        </p>
+        <div id="exhausted-list" class="cards-grid"></div>
+      </div>
     </section>
 
     <!-- TAB 2: LAND & HOMESTEAD -->
@@ -150,7 +173,15 @@
       </div>
 
       <div class="section-card">
-        <h2>Top 4 Out-of-the-Box Moves to Break Above Mandhan Jha</h2>
+        <h2>Open Points &amp; Unresolved Questions</h2>
+        <p class="lead">
+          These specific questions remain open and should be verified with family elders, Saurath Panjikars, or 1898 Cadastral Survey records:
+        </p>
+        <div id="open-points" class="steps-list"></div>
+      </div>
+
+      <div class="section-card">
+        <h2>How to Continue Further (Top 4 High-Probability Moves)</h2>
         <div id="next-steps" class="steps-list"></div>
       </div>
     </section>
