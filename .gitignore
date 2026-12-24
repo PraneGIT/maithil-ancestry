@@ -1,0 +1,5 @@
+*.pdf
+*.xls
+*.xlsx
+.DS_Store
+node_modules/
