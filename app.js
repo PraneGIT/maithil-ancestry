@@ -13,42 +13,62 @@
     });
   });
 
-  // Render Tree
+  // Render Tree with filter support
   const treeRoot = document.getElementById("tree-root");
-  data.generations.forEach((gen) => {
-    const row = document.createElement("div");
-    row.className = "gen-row";
+  function renderTree(filter) {
+    treeRoot.innerHTML = "";
+    data.generations.forEach((gen) => {
+      const visibleNodes = gen.nodes.filter((n) => {
+        if (filter === "direct") return n.highlight || n.type === "panji" || n.type === "gap-card";
+        if (filter === "verified") return n.type === "verified" || n.type === "panji";
+        return true;
+      });
+      if (!visibleNodes.length) return;
 
-    const label = document.createElement("div");
-    label.className = "gen-label";
-    label.textContent = gen.label;
-    row.appendChild(label);
+      const row = document.createElement("div");
+      row.className = "gen-row";
 
-    const nodesRow = document.createElement("div");
-    nodesRow.className = "nodes-row";
+      const label = document.createElement("div");
+      label.className = "gen-label";
+      label.textContent = gen.label;
+      row.appendChild(label);
 
-    gen.nodes.forEach((n) => {
-      const card = document.createElement("button");
-      card.type = "button";
-      card.className = `node-card ${n.type}${n.highlight ? " highlight" : ""}`;
-      card.innerHTML = `
-        <span class="node-badge">${n.badge}</span>
-        <div class="node-name">${n.name}</div>
-        <div class="node-deva">${n.deva}</div>
-        <div class="node-sub">${n.sub}</div>
-      `;
-      card.addEventListener("click", () => openDrawer(n));
-      nodesRow.appendChild(card);
+      const nodesRow = document.createElement("div");
+      nodesRow.className = "nodes-row";
+
+      visibleNodes.forEach((n) => {
+        const card = document.createElement("button");
+        card.type = "button";
+        card.className = `node-card ${n.type}${n.highlight ? " highlight" : ""}`;
+        card.innerHTML = `
+          <span class="node-badge">${n.badge}</span>
+          <div class="node-name">${n.name}</div>
+          <div class="node-deva">${n.deva}</div>
+          <div class="node-sub">${n.sub}</div>
+        `;
+        card.addEventListener("click", () => openDrawer(n));
+        nodesRow.appendChild(card);
+      });
+
+      row.appendChild(nodesRow);
+      treeRoot.appendChild(row);
+
+      if (gen.connector !== "none") {
+        const conn = document.createElement("div");
+        conn.className = `connector${gen.connector === "dashed" ? " dashed" : ""}`;
+        treeRoot.appendChild(conn);
+      }
     });
+  }
 
-    row.appendChild(nodesRow);
-    treeRoot.appendChild(row);
+  renderTree("all");
 
-    if (gen.connector !== "none") {
-      const conn = document.createElement("div");
-      conn.className = `connector${gen.connector === "dashed" ? " dashed" : ""}`;
-      treeRoot.appendChild(conn);
-    }
+  document.querySelectorAll("#tree-filters .chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      document.querySelectorAll("#tree-filters .chip").forEach((c) => c.classList.remove("active"));
+      chip.classList.add("active");
+      renderTree(chip.dataset.filter);
+    });
   });
 
   // Render Co-Partition Table
