@@ -90,6 +90,7 @@
       <button class="tab" data-tab="land">3. Land &amp; Courtyard</button>
       <button class="tab" data-tab="panji">4. Classical Panji</button>
       <button class="tab" data-tab="next">5. Open Points &amp; Next</button>
+      <button class="tab" data-tab="methodology">6. Methodology Essay</button>
     </div>
   </nav>
 
@@ -269,6 +270,136 @@
         <h2>How to Continue Further (Top 4 High-Probability Moves)</h2>
         <div id="next-steps" class="steps-list"></div>
       </div>
+    </section>
+
+    <!-- TAB 6: METHODOLOGY ESSAY -->
+    <section id="tab-methodology" class="tab-panel">
+      <article class="mithila-card essay">
+        <div class="card-kicker">RESEARCH MONOGRAPH · METHODOLOGIES &amp; SOURCES</div>
+        <h2>Reconstructing a Maithil Brahmin Lineage from Fragmented Digital Archives</h2>
+
+        <p>
+          Tracing a Maithil Brahmin family tree digitally presents a striking paradox. Physically, Mithila possesses one of
+          the most rigorous genealogical archives in human history: the <strong>Panji Prabandha</strong>, codified around
+          1326 CE under King Harisimhadeva of the Karnata dynasty to track paternal and maternal lineages across centuries
+          and enforce exogamous marriage rules. Digitally, however, that heritage is fractured. Unlike Western genealogy—where
+          centralized civil registries and indexed censuses allow instant top-down lookups—Mithila’s records remain
+          decentralized across hereditary <strong>Panjikar</strong> families in Madhubani and Darbhanga, written in dense
+          Devanagari or archaic <strong>Tirhuta (Mithilakshara)</strong> shorthand, and often kept offline due to active
+          matrimonial privacy norms.
+        </p>
+
+        <p>
+          To reconstruct the lineage of the <strong>Jha</strong> family of <strong>Phulparas (Madhubani, Bihar)</strong>—starting
+          from only a Gotra (<em>Vatsya</em>), a colloquial Mool (<em>Bahilwar Kashyam</em>), a town (<em>Phulparas</em>),
+          and three modern paternal names (<em>Amiya Nath Jha ← Dev Nandan Jha ← Manthan Jha</em>)—we used a
+          <strong>dual-direction, forensic methodology</strong>: working <strong>top-down</strong> from medieval Panji
+          manuscripts and colonial ethnography, while simultaneously working <strong>bottom-up</strong> through modern Bihar
+          revenue and land-survey records, holding a strict evidentiary line so that no generational bridge was ever guessed
+          or fabricated.
+        </p>
+
+        <h3>1. Top-Down Reconstruction: Orthographic Normalization, OCR-Tolerant Mining &amp; Mithilakshar Paleography</h3>
+        <p>
+          The first methodological hurdle in Indian genealogy is <strong>orthographic drift</strong>: spoken (<em>Laukik</em>)
+          clan names rarely match their formal (<em>Maulik</em>) archival spellings. By cross-referencing the
+          <strong>PAAG Foundation’s canonical Vatsa Gotra register</strong>, <strong>Sir H. H. Risley’s <em>The Tribes and
+          Castes of Bengal</em>, Vol. I (1891)</strong> on Internet Archive, and <em>Videha</em>’s Panji scholarship, we
+          resolved <em>"Bahilwar Kashyam"</em> into its exact classical identity: <strong>Vatsa Gotra → Baherarhi
+          (<code>बहेराढ़ी</code>) Mool → Kasiam (<code>कसियाम</code>) Dera</strong>. Risley (1891) provided independent
+          colonial-era corroboration verbatim: <em>"Bahirarwar-Kasiam, a mul of the Batsa section of Maithil Brahmans in
+          Behar,"</em> anchoring the Dera to the revenue village of <strong>Kasiam (Thana No. 251, Lakhnaur Block,
+          Madhubani)</strong>, directly adjacent to Phulparas.
+        </p>
+        <p>
+          Next, rather than relying on shallow search-engine snippets, we downloaded and extracted <strong>13 digitized
+          <em>Videha</em> Panji volumes</strong> (~116 MB / ~34 million characters of text), including <em>Decoding the Panji
+          of Mithila</em> (Vols. 1–6), <em>Genome Mapping: Panji Prabandh of Mithila (450–2009 AD)</em>, <em>Genealogical
+          Mapping Part 2</em>, <em>Dooshan Panji</em>, and <code>PANJI_MERGED.pdf</code>. Standard keyword searches initially
+          failed on these PDFs because legacy Devanagari PDF font encodings reorder vowel matras (<code>किसयाम</code> instead
+          of <code>कसियाम</code>) and swap conjunct glyphs (<code>कत्रसयाम</code>, <code>कलसयाम</code>, <code>कभसयाम</code>,
+          and <code>वहेराढ़ी</code> for <code>बहेराढ़ी</code>). Designing <strong>visual-order and font-swap-tolerant regular
+          expressions</strong> unlocked <strong>33 primary <em>Kasiam Baheradhi</em> Panji entries</strong>, including classical
+          four-generation chains (<em>Kashi → Jayadev → Bachhai → Mahinath</em>, <em>Prachin Panji</em> p. 1.144) and a direct
+          Phulparas anchor (<code>फूलपरास वासी कसियाम बहेराढ़ी सँ भैयो / भैया</code>, <code>PANJI_MERGED.pdf</code> p. 984),
+          whose four descending generations up to the ~2009 publication cutoff place him around <strong>~1875–1900</strong>.
+        </p>
+        <p>
+          Finally, three downloaded volumes—including the 59-page <code>panji_directory_chotijha_shakha_pustak.pdf</code>
+          (copying the <strong>1692 CE / Shaka 1614 <em>Devananda Panji</em></strong>)—contained zero embedded text because
+          they were image-only scans of handwritten <strong>Mithilakshar (Tirhuta)</strong> script. By visually reading the
+          scanned pages at high resolution, we uncovered the missing apical ancestor of the entire Mool on <strong>page 25,
+          line 23</strong> (<em>Raghudeva’s Sad-Biji Kathanam</em>): <code>तथैव बहेराढ़ी ग्राम सं बीजी पुरुषोत्तमः</code>—establishing
+          <strong>Purushottama (<code>पुरुषोत्तम</code>)</strong> as the founding <em>Biji Purusha</em> of Baherarhi Gram,
+          alongside Vatsa Gotra’s <em>Panchapravara</em> (p. 27, p. 45) and medieval <em>Baherarhi</em> scholars indexed from 1692 CE.
+        </p>
+
+        <h3>2. Bottom-Up Forensics: Revenue Registers, Binary-Searched Khatiyans &amp; Spatial Co-Partition Analysis</h3>
+        <p>
+          While the classical Panji anchored the top of the tree (14th–19th centuries), it stopped short of post-1900 Phulparas
+          households. To climb upward from the present, we pivoted to <strong>official Bihar Government land records</strong>.
+        </p>
+        <p>
+          First, we parsed full <strong>Bihar Bhumi Register-II (Jamabandi)</strong> exports across three Mauzas—<strong>Lakhnaur-247</strong>
+          (6,115 rows), <strong>Phulparas-105</strong> (3,731 rows), and <strong>Kasiam-251</strong> (990 rows). Exact string
+          matching for <em>Amiya Nath Jha</em> initially returned nothing, so we applied <strong>Devanagari handwriting-error
+          modeling</strong>: in cursive Hindi/Kaithi ledgers, <code>म</code> (<em>ma</em>) and <code>भ</code> (<em>bha</em>)
+          are frequently confused by data-entry operators. That fuzzy scan immediately surfaced <code>अभिनाथ झा वगैरह</code> on
+          <strong>Vol. 1, Page 694 (Jamabandi 2189, Tauzi 6424)</strong> of <code>फुलपरास - 105</code>, whose official
+          Jamabandi sheet confirmed <code>पिता: देवनंदन झा</code>. Applying a second archival heuristic—<strong>register
+          adjacency</strong> (brothers are entered on consecutive pages during partition)—immediately revealed Amiya Nath Jha’s
+          two full brothers on the very next two pages: <code>जगरनाथ झा</code> (Page 695, Jamabandi 2190, lagan paid 1962–1974)
+          and <code>उग्रनाथ झा</code> (Page 696, Jamabandi 2191).
+        </p>
+        <p>
+          Second, to step above Dev Nandan Jha, we analyzed <strong>all four volumes (1,308 pages)</strong> of the official
+          <strong>1991 Revisional Survey Continuous Khatiyan</strong> for <strong>Mauza Phulparas urf Basti (Thana 105)</strong>.
+          Because the handwritten Hindi Khatiyans are sorted alphabetically by the first letter of the <em>raiyat</em>’s name,
+          we ran parallel <strong>binary searches</strong> across rendered page images. On <strong>Page 227</strong> of Volume 1
+          (<code>NjIx...5548.pdf</code>; mirrored on Page 56 of <code>Mjc0...6528.pdf</code>), we located <strong>Khata 311</strong>
+          (<code>देव नन्दन झा पिता मनधन झा</code>, 6 plots including the 33-dismil ancestral homestead <strong>Plot 1780</strong>)
+          and <strong>Khata 312</strong> (<code>देव नन्दन झा वो भोला झा पिता मनधन झा अंश समान</code>). This single page
+          corrected the family’s oral spelling of <em>Manthan</em> to <code>मनधन झा</code> (<em>Mandhan Jha</em>)—while neighbor
+          <em>Jay Nandan Jha’s</em> Khata 191, Plot 1651 boundary confirmed the colloquial spelling <code>मंथन झा</code>—and
+          uncovered Dev Nandan Jha’s full brother, <code>भोला झा</code> (<em>Bhola Jha</em>).
+        </p>
+        <p>
+          Third, we applied <strong>spatial co-partition forensics</strong> using the volume’s <strong>Plot Index
+          (<code>खसरा-निदर्शक</code>)</strong>. Under traditional Mithila <em>Mitakshara</em> inheritance, unrelated families
+          do not simultaneously co-partition both a residential courtyard and a distant orchard. Cross-mapping the immediate
+          neighbors of <strong>Homestead Plot 1780</strong> (<code>Plots 1774–1785</code>) against the neighbors of
+          <strong>Mango Grove Plot 177</strong> (<code>Plots 175–180</code>, 1,600 plots away) revealed four intertwined Brahmin
+          households: <strong>Dev Nandan Jha</strong> (<code>s/o Mandhan Jha</code>, Khata 311), <strong>Chandra Maya Ojhain</strong>
+          (<code>w/o Bhola Jha</code>, Khata 150), <strong>Bhadeshwar &amp; Janeshwar Jha</strong> (<code>s/o Maya Jha</code>,
+          Khata 534, whose Plot 176 is sandwiched on both North and South by Dev Nandan), and <strong>Mahasham Jha</strong>
+          (<code>s/o Naubat Jha</code>, Khata 558). This dual co-partition strongly identifies <strong>Mandhan Jha</strong>,
+          <strong>Maya Jha</strong>, and <strong>Naubat Jha</strong> as agnatic brothers or first cousins descended from a single
+          1898 Cadastral Survey ancestor—and raises a paleographic hypothesis that the Phulparas Panji anchor <code>भैयो</code>
+          (<em>Bhaiyo</em>, ~1875–1900) may be a cursive Mithilakshar reading of <code>माया</code> (<em>Maya</em>) or their
+          shared kinsman.
+        </p>
+
+        <h3>3. Systematic Negative Verification &amp; Epistemic Discipline</h3>
+        <p>
+          Equally important to what was found is <strong>what was rigorously ruled out</strong>. We swept 20th- and 21st-century
+          open archives—including the <strong>Extraordinary Gazette of India (2006 &amp; 2026)</strong>, <strong>Patna High
+          Court</strong> judgments, <strong>Shodhganga</strong> LNMU PhD theses, <strong>K.P. Jayaswal’s <em>Descriptive
+          Catalogue of Manuscripts in Mithila</em> (1927–1937, 2.05M chars)</strong> on Archive.org, Hindi regional newspapers,
+          WikiTree, Bhunaksha Bihar, and FamilySearch (confirming that the 36 digitized Bihar Maithil Panjikar collections,
+          including Koilukh’s <em>Pandit Kirtinand Jha</em>, are custodian-restricted to physical FamilySearch Centers).
+        </p>
+        <p>
+          Throughout the investigation, we enforced a strict <strong>three-tier epistemic boundary</strong>: (1) <em>Verified
+          Primary Facts</em> directly attested in 1692 CE Mithilakshar, Risley 1891, Bihar Register-II, or 1991 RS Khatiyan;
+          (2) <em>Forensically Probable Links</em> (such as the <em>Mandhan–Maya–Naubat</em> dual co-partition cluster), explicitly
+          labeled as probable rather than proven; and (3) <em>Unbridged Historical Gaps</em> (the ~14th–19th century interval
+          above <em>Mandhan Jha</em>), intentionally left open rather than filled by speculation. By documenting both the
+          verified evidence trail and every exhausted digital source, this archive reaches the exact frontier of what open
+          digital records can yield—leaving a clean, high-precision handoff to the remaining physical records capable of crossing
+          the 1890s barrier: the <strong>1896–1903 Cadastral Survey Khatiyan / 1970s <code>याददाश्त पंजी</code></strong>
+          (Darbhanga/Madhubani Record Room) and the living <strong>Saurath / Koilukh Panjikar</strong> <em>Utara</em> ledgers.
+        </p>
+      </article>
     </section>
   </main>
 
